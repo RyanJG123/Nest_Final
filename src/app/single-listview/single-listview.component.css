@@ -1,0 +1,11 @@
+:host{display:block;padding:1rem}
+.single-view .card{display:flex;gap:1rem;align-items:flex-start;max-width:900px;margin:0 auto}
+.single-view img{width:420px;height:420px;object-fit:cover;border-radius:6px}
+.meta h2{margin:0}
+.desc{margin-top:0.5rem;color:#555}
+.price{font-weight:700;margin-top:0.75rem}
+.error{color:#b00020;margin-top:0.75rem;font-weight:600;text-align:center}
+.btn-retry{background:#0b67ff;color:#fff;border:none;padding:0.5rem 0.75rem;border-radius:6px;cursor:pointer;margin-top:0.5rem}
+.btn-retry:hover{opacity:0.95}
+.spinner{opacity:0.7;margin-left:0.5rem}
+

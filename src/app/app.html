@@ -1,0 +1,78 @@
+<!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * -->
+<!-- * * * * * * * * * * * The content below * * * * * * * * * * * -->
+<!-- * * * * * * * * * * is only a placeholder * * * * * * * * * * -->
+<!-- * * * * * * * * * * and can be replaced.  * * * * * * * * * * -->
+<!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * -->
+<!-- * * * * * * * * * Delete the template below * * * * * * * * * -->
+<!-- * * * * * * * to get started with your project! * * * * * * * -->
+<!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * -->
+
+<style>
+  :host {
+    font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    box-sizing: border-box;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    color: #0f172a;
+  }
+
+  /* Header / Navbar */
+  .site-header { display:flex; align-items:center; justify-content:space-between; padding:0.75rem 1rem; border-bottom:1px solid #e6edf3; background:#fff }
+  .site-header .logo { font-weight:700; color:#102a43; font-size:1.125rem }
+  .site-nav a { margin-left:1rem; text-decoration:none; color:#334155; font-weight:500 }
+  .site-nav a:hover { color:#0f172a }
+
+  /* Main container */
+  .site-main { max-width:1100px; margin:1.5rem auto; padding:1.5rem; min-height:60vh; background:#f6fbff; border-radius:8px }
+
+  /* Footer */
+  .site-footer { background:#0b1220; color:#e6eef8; padding:2rem 1rem; margin-top:2rem }
+  .footer-inner { max-width:1100px; margin:0 auto; display:flex; justify-content:space-between; gap:1rem; align-items:flex-start; flex-wrap:wrap }
+  .footer-links a { color:#9fb3c8; text-decoration:none; margin-right:1rem }
+  .footer-links a:hover { color:#e6eef8 }
+  .small { font-size:0.9rem; color:#98a9bd }
+
+  @media (max-width:600px) {
+    .site-header { padding:0.5rem }
+    .site-nav { display:flex; gap:0.5rem }
+    .footer-inner { flex-direction:column; align-items:flex-start }
+  }
+</style>
+
+<header class="site-header">
+  <div class="logo">MyStore</div>
+  <nav class="site-nav">
+    <a routerLink="/">Home</a>
+    <a routerLink="/contact">Contact</a>
+  </nav>
+</header>
+
+<main class="site-main">
+  <router-outlet></router-outlet>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <div class="logo">MyStore</div>
+      
+    </div>
+
+    <div class="footer-links">
+      <a href="/">Home</a>
+      <a href="/contact">Contact</a>
+      <a href="#" target="_blank" rel="noopener">Privacy</a>
+      <a href="#" target="_blank" rel="noopener">Terms</a>
+    </div>
+
+    <div>
+      <div class="small">Contact: <a href="mailto:mystore@gmail.com" style="color:inherit">mystore@gmail.com</a></div>
+      
+    </div>
+  </div>
+
+  <div style="text-align:center;margin-top:1rem;font-size:0.9rem;opacity:0.8">© MyStore 2026</div>
+</footer>
+
+
+

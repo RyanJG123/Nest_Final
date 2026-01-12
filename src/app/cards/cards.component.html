@@ -1,0 +1,12 @@
+<div class="cards-container">
+  <div *ngIf="!products.length">Loading products...</div>
+  <div class="grid">
+    <div class="card" *ngFor="let item of products; trackBy: trackById">
+      <a [routerLink]="['/singleview', item.id]" [state]="{ product: item }">
+        <img [src]="item.thumbnail || item.images?.[0] || item.image" alt="{{item.title}}" />
+        <h3>{{item.title}}</h3>
+        <p class="price">${{item.price}}</p>
+      </a>
+    </div>
+  </div>
+</div>
